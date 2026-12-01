@@ -1,6 +1,6 @@
 {
-  "name": "게임 이름",
-  "short_name": "게임 이름",
+  "name": "오늘 뭐 입지",
+  "short_name": "오늘 뭐 입지",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#ffffff",
